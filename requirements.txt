@@ -1,0 +1,2 @@
+# No external dependencies required for the built-in HTTP server.
+# Python standard library is sufficient for server.py
